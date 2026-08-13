@@ -80,7 +80,7 @@ export const Step6Export: React.FC = () => {
 
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem' }}>
               <a
-                href={project ? api.getExportedStreamUrl(project.id) : '#'}
+                href={project ? `${api.getExportedStreamUrl(project.id)}?t=${exportTimestamp}` : '#'}
                 download={`${project?.name || 'urdu_caption_video'}.mp4`}
                 className="btn btn-success"
                 style={{ padding: '0.8rem 2rem', fontSize: '1rem', textDecoration: 'none' }}

@@ -253,7 +253,10 @@ export const Step5Style: React.FC = () => {
           Back to Edit
         </button>
 
-        <button className="btn btn-primary" onClick={() => setCurrentStep(6)}>
+        <button className="btn btn-primary" onClick={async () => {
+          await updateStyle(style);
+          setCurrentStep(6);
+        }}>
           Proceed to Export (Step 6)
           <ArrowRight size={16} />
         </button>
