@@ -1,2 +1,23 @@
+# Frontend
+node_modules/
+dist/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Backend generated data
+backend/data/
+backend/.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
 node_modules
 dist
